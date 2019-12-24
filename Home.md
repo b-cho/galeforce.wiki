@@ -2,7 +2,7 @@ Welcome to the Sightstone wiki!
 
 # Installation and Setup
 
-First, simply install Sighstone's dependencies using `npm install`. To build the server, run `npm run build`, and run the server using `npm start`.
+First, simply install Sightstone's dependencies using `npm install`. To build the server, run `npm run build`, and run the server using `npm start`.
 
 Sightstone relies on environment variables for the port, database type/URI, and Riot API key. These can be set in a `.env` file in the root directory of the repository or can be set using `export` or equivalents.
 
