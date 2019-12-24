@@ -25,6 +25,6 @@ Sightstone.init().then(async () => { // Initialize sightstone
     Sightstone.match.upsert(match: MatchInterface).run();
 
     let orderedMasteryLeaderboard: object[] = await Sightstone.analysis.mastery.getLeaderboard(champion: number).run();
-```
 });
+```
 
